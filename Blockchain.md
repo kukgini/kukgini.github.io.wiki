@@ -1,0 +1,1 @@
+[Byzantine Attacks/Fault Tolerance In a Nutshell](https://www.youtube.com/watch?v=jLpBqN9D0S8)
