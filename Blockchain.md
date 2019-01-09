@@ -5,3 +5,7 @@
 * [Byzantine Attacks/Fault Tolerance In a Nutshell](https://www.youtube.com/watch?v=jLpBqN9D0S8)
 * [L6: Byzantine Fault Tolerance](https://www.youtube.com/watch?v=_e4wNoTV3Gw)
 * [Bitcoin and Byzantine Generals | Programmer explains](https://www.youtube.com/watch?v=kE51N84hBxU)
+
+## Links
+* [가상화폐 기반인 블록체인 기술 연구개발의 시스템 응용과 이슈, 엄현상 서울대 컴퓨터공학부 교수](http://mysnu.org/m/community/newtechnology.php?search_order=&search_part=&c_cate1=&mode=v&idx=11700&thisPageNum=)
+* [블록체인의 기술적 구성 요소, 장우진 서울대 산업공학과 교수](http://mysnu.org/m/community/newtechnology.php?search_order=&search_part=&c_cate1=&mode=v&idx=11699&thisPageNum=)
