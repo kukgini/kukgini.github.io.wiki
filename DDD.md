@@ -1,0 +1,1 @@
+* [Best Practice - An Introduction To Domain-Driven Design, by David Laribee | February 2009](https://msdn.microsoft.com/en-us/magazine/dd419654.aspx)
