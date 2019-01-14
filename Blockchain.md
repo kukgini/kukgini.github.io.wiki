@@ -12,3 +12,4 @@
 
 ## Terms
 * [Multisignature, multisig](https://en.bitcoin.it/wiki/Multisignature)
+* [Governance](https://steemit.com/governance/@nskl1004/4bmkma)
