@@ -13,3 +13,4 @@
 ## Terms
 * [Multisignature, multisig](https://en.bitcoin.it/wiki/Multisignature)
 * [Governance](https://steemit.com/governance/@nskl1004/4bmkma)
+* [Proof of Stake, PoS](https://banksalad.com/contents/쉽게-설명하는-블록체인-지분증명이란-lr7RH)
