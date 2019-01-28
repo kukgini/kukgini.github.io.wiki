@@ -1,0 +1,1 @@
+https://github.com/WebOfTrustInfo/self-sovereign-identity
